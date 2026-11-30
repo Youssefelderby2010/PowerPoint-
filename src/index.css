@@ -1,0 +1,128 @@
+/*
+ * © 2026 FAST CODE. All Rights Reserved.
+ * Owned and Developed by Engineering Yousef Eldeby.
+ * Proprietary and Confidential. Unauthorized copying, distribution,
+ * or modification of this source code is strictly prohibited.
+ */
+
+@import "tailwindcss";
+
+@theme {
+  --color-fc-deep: #35134F;
+  --color-fc-primary: #5A2D82;
+  --color-fc-medium: #8151A8;
+  --color-fc-light: #B58AD1;
+  --color-fc-lavender: #E6D9F5;
+  --color-fc-white: #FFFFFF;
+  --color-fc-ink: #220B34;
+  --color-fc-muted: #5C4670;
+
+  --font-display: "Plus Jakarta Sans", "Cairo", system-ui, -apple-system, sans-serif;
+  --font-sans: "DM Sans", "IBM Plex Sans Arabic", system-ui, -apple-system, sans-serif;
+  --font-arabic-display: "Cairo", "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-arabic-sans: "IBM Plex Sans Arabic", "Cairo", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    color: #220B34;
+    background-color: #FFFFFF;
+  }
+
+  [dir="rtl"] {
+    font-family: var(--font-arabic-sans);
+  }
+
+  [dir="rtl"] h1,
+  [dir="rtl"] h2,
+  [dir="rtl"] h3,
+  [dir="rtl"] h4 {
+    font-family: var(--font-arabic-display);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  button, a, input, textarea, select {
+    transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  :focus-visible {
+    outline: 2px solid #8151A8;
+    outline-offset: 2px;
+  }
+}
+
+.font-arabic {
+  font-family: var(--font-arabic-sans);
+}
+
+.font-arabic h1,
+.font-arabic h2,
+.font-arabic h3 {
+  font-family: var(--font-arabic-display);
+}
+
+.fc-gradient-nav {
+  background: linear-gradient(135deg, #35134F 0%, #5A2D82 100%);
+}
+
+.fc-gradient-btn {
+  background: linear-gradient(135deg, #5A2D82 0%, #8151A8 100%);
+}
+
+.fc-gradient-btn:hover {
+  background: linear-gradient(135deg, #4B236E 0%, #714299 100%);
+}
+
+.fc-gradient-surface {
+  background: linear-gradient(180deg, #FBF9FE 0%, #F4ECFB 100%);
+}
+
+.fc-gradient-card {
+  background: linear-gradient(145deg, #FFFFFF 0%, #F8F3FC 100%);
+}
+
+.fc-shadow-soft {
+  box-shadow: 0 10px 30px -12px rgba(53, 19, 79, 0.14), 0 2px 6px -2px rgba(90, 45, 130, 0.08);
+}
+
+.fc-shadow-elevated {
+  box-shadow: 0 22px 48px -18px rgba(53, 19, 79, 0.24), 0 6px 16px -6px rgba(90, 45, 130, 0.14);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Refined FAST CODE purple scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F6F0FC;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #C7A6DF;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #8151A8;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
